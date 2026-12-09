@@ -19,6 +19,7 @@
 ## 📅 주요 마일스톤 및 의사결정 로그
 
 ### 2026-12-09
+- **`dev.ideaspot360.com` 2차 색인 요청 완료 (`2026-12-09`)**: `2026-12-08` 홈+핵심 9건 요청에 이어 잔여 9개 URL 모두 Google Search Console 색인 생성 요청 완료 (내부 링크 `e1874bc` 반영 상태).
 - **네이버 `infopiece` 3편(오메가3 rTG 가이드) 발행 준비 완료**: `naver_infopiece_03_omega3_rtg.md` H1·LaTeX·금지어(`치료/예방`) 제거, `[출처: ...]` 하단(`※ 안내·유의사항` 바로 위) 이동, 4종 PNG(잘림·겹침·`□` 깨짐) 재렌더링 → 레드팀(`8a1818a8`) `PASSED`, 게이트키퍼 `100/100`, `posts.db`(`id=1438`/`NAVER_REVISED`) 기록 후 대화창 표준 서식 제공(수동 발행 대기).
 - **네이버 `tidynote` 3편(옵시디언 가이드) 웹 수동 발행 완료 (`2026-12-09 01:22`)**: `naver_tidynote_03_obsidian_guide.md` H1 제거, `[출처: ...]` 하단(`※ 안내·유의사항` 바로 위) 이동, 도안 1·3·4번(잘림/여백) 재렌더링 → 레드팀(`25835ec3`) `PASSED`, 게이트키퍼 `100/100` 후 수동 발행 완료 (`posts.db` `id=252` `PUBLISHED` / `publishing_logs` `NAVER_MANUAL_PUBLISH` 기록).
 - **공공 API 사설 블로그 2종 중장기 로드맵 확정 (`MASTER_PLAN.md` 6장 / `AGENTS.md`)**: ① 국내 API 블로그(`KOSIS`·`ECOS`·`국토부 실거래가` 4대 주제), ② 미국 영어권 API 블로그(`BLS`·`US Census`·`College Scorecard`·`EIA` 4대 주제) — 우선 둘 다 `ideaspot360.com` 사설 도메인 방식으로 기록 확정.
